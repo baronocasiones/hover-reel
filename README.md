@@ -43,7 +43,12 @@ The app is frontend-only: Vite + React, no backend, accounts, database, router, 
 
 ## Deploy
 
-`render.yaml` describes a Render static site using `npm ci && npm run build` and publishing `dist/`. No live deployment or public repository is included in this folder.
+- **Public repository:** <https://github.com/baronocasiones/hover-reel>
+- **Live site (GitHub Pages):** <https://baronocasiones.github.io/hover-reel/>
+
+The GitHub Pages build uses the project subpath: `npx vite build --base=/hover-reel/` and publishes the output to the `gh-pages` branch. Seed asset paths follow `import.meta.env.BASE_URL`, and `public/.nojekyll` is included.
+
+`render.yaml` also describes a Render static site using `npm ci && npm run build`, publishing `dist/`, with Node `22.12.0`. The Render Blueprint is ready but has not been deployed.
 
 ## Demo sources
 
